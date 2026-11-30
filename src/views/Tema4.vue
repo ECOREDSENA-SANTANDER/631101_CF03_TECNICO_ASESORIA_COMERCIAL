@@ -175,7 +175,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="Del dato a la decisión: el poder de la información en las ventas"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/Podcast_CF3_631101_Tecnico_en_Asesoria_comercial.mp3')"
               ).mb-0
                 p.mb-0 
 
