@@ -37,7 +37,7 @@
       .col-lg-12
         .titulo-sexto.mb-4
           h5 Tabla 1.
-          | Comparación de los enfoques para cálculo de caudal ambiental
+          | Características esenciales de un informe
         .tabla-a.tab1.mb-0
           table
             thead

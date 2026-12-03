@@ -34,7 +34,7 @@
     
     p.mb-4(data-aos="fade-right") Representan características, cualidades o categorías que no se expresan principalmente como cantidades numéricas.
     p.mb-4(data-aos="fade-left") #[b Por ejemplo:] tipo de cliente, medio de pago, canal de compra o nivel de satisfacción.
-    p.mb-5(data-aos="fade-right") Variables cualitativas pueden ser:
+    p.mb-4(data-aos="fade-right") Las variables cualitativas pueden ser:
 
     .row.justify-content-center.align-items.mb-5(data-aos="fade-left")
       .col-lg-6.col-md-6.mb-lg-0.mb-md-0.mb-4
@@ -56,7 +56,7 @@
 
     p.mb-4(data-aos="fade-left") Representan cantidades que pueden expresarse mediante valores numéricos y sobre las cuales es posible realizar operaciones matemáticas. 
     p.mb-4(data-aos="fade-right") #[b Por ejemplo:] número de compras, edad, valor de una venta o tiempo de atención.
-    p.mb-5(data-aos="fade-left") Variables cuantitativas pueden ser:
+    p.mb-4(data-aos="fade-left") Las variables cuantitativas pueden ser:
 
     .row.justify-content-center.align-items.mb-5(data-aos="fade-right")
       .col-lg-6.col-md-6.mb-lg-0.mb-md-0.mb-4
@@ -69,8 +69,8 @@
         .bg6.p-lg-5.p-4.h-100
           .bg7.p-1.mb-4
             h4.mb-0.text-white.ps-3 Continuas
-          p.mb-4 Toman valores que generalmente resultan de un conteo. 
-          p.mb-0 #[b Ejemplo:] número de productos comprados: 1, 2, 3 o más.
+          p.mb-4 Pueden tomar diferentes valores dentro de un intervalo y normalmente se obtienen mediante una medición. 
+          p.mb-0 #[b Ejemplo:] tiempo de atención de un cliente o peso de un producto.
 
     p.mb-0(data-aos="fade-left") Esta clasificación ayuda a determinar la manera más adecuada de registrar, organizar, representar y analizar los datos.
 

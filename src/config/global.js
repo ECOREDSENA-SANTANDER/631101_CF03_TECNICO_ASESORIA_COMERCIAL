@@ -263,15 +263,11 @@ export default {
       link: '',
     },
     {
-      referencia: 'IBM. (2025). Data quality dimensions. IBM.',
+      referencia: 'IBM. (2025). Data quality dimensions.',
       link: '',
     },
     {
-      referencia: 'IBM. (s. f.). Data quality dimensions. IBM Documentation.',
-      link: '',
-    },
-    {
-      referencia: 'IBM. (s. f.). Managing data quality. IBM Documentation.',
+      referencia: 'IBM. (s. f.). Managing data quality.',
       link: '',
     },
     {
@@ -280,22 +276,22 @@ export default {
       link: '',
     },
     {
-      referencia: 'QuestionPro. (s. f.). Análisis de datos. QuestionPro.',
+      referencia: 'QuestionPro. (s. f.). Análisis de datos.',
       link: '',
     },
     {
       referencia:
-        'QuestionPro. (2026). Análisis descriptivo: Qué es y mejores consejos para investigadores. QuestionPro.',
+        'QuestionPro. (2026). Análisis descriptivo: Qué es y mejores consejos para investigadores.',
       link: '',
     },
     {
       referencia:
-        'SAS Institute Inc. (s. f.). Minería de datos: Qué es y por qué es importante. SAS.',
+        'SAS Institute Inc. (s. f.). Minería de datos: Qué es y por qué es importante.',
       link: '',
     },
     {
       referencia:
-        'Comisión Económica para América Latina y el Caribe. (s. f.). Biblioguías: Gestión del conocimiento (GDC): Datos, información y conocimiento. CEPAL.',
+        'Comisión Económica para América Latina y el Caribe. (s. f.). Biblioguías: Gestión del conocimiento (GDC): Datos, información y conocimiento.',
       link: '',
     },
   ],
@@ -322,7 +318,7 @@ export default {
         {
           nombre: 'Javier del Carmen Martínez Pérez',
           cargo: 'Instructor técnico',
-          centro: 'Regional Bolívar - Centro de Comercio y Servicio',
+          centro: 'Centro de Comercio y Servicio - Regional Bolívar',
         },
         {
           nombre: 'Sandra Paola Morales Páez',
@@ -335,7 +331,7 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Julian Fernando Vanegas Vega',
+          nombre: 'Julián Fernando Vanegas Vega',
           cargo: 'Diseñador de contenidos',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -345,7 +341,7 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -355,12 +351,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
+          nombre: 'Yineth Ibette González Quintero',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
